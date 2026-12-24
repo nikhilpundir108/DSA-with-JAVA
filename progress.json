@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-19T09:32:01.702Z",
-  "totalSolved": 415,
+  "lastSyncedAt": "2026-12-24T17:34:25.536Z",
+  "totalSolved": 420,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -1901,6 +1901,25 @@
         }
       ]
     },
+    "2062": {
+      "frontendId": "2062",
+      "title": "Count Vowel Substrings of a String",
+      "titleSlug": "count-vowel-substrings-of-a-string",
+      "difficulty": "Easy",
+      "directory": "2062-count-vowel-substrings-of-a-string",
+      "submissions": [
+        {
+          "submissionId": "2223223156",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "19 ms",
+          "runtimePercentile": "15.01%",
+          "memory": "46.3 MB",
+          "memoryPercentile": "6.63%",
+          "timestamp": 1798020960
+        }
+      ]
+    },
     "2078": {
       "frontendId": "2078",
       "title": "Two Furthest Houses With Different Colors",
@@ -2236,6 +2255,26 @@
           "memory": "43.5 MB",
           "memoryPercentile": "83.50%",
           "timestamp": 1797671341
+        },
+        {
+          "submissionId": "2221371090",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "43.4 MB",
+          "memoryPercentile": "91.71%",
+          "timestamp": 1797788983
+        },
+        {
+          "submissionId": "2221981603",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "43.6 MB",
+          "memoryPercentile": "72.37%",
+          "timestamp": 1797869042
         }
       ]
     },
@@ -2370,6 +2409,25 @@
           "memory": "92.3 MB",
           "memoryPercentile": "35.17%",
           "timestamp": 1796827836
+        }
+      ]
+    },
+    "2262": {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "titleSlug": "total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "directory": "2262-total-appeal-of-a-string",
+      "submissions": [
+        {
+          "submissionId": "2223210173",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "6 ms",
+          "runtimePercentile": "95.19%",
+          "memory": "46.4 MB",
+          "memoryPercentile": "48.08%",
+          "timestamp": 1798019672
         }
       ]
     },
@@ -3949,6 +4007,25 @@
           "memory": "43.9 MB",
           "memoryPercentile": "67.14%",
           "timestamp": 1789918638
+        }
+      ]
+    },
+    "3545": {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "titleSlug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "directory": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "submissions": [
+        {
+          "submissionId": "2222732938",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "5 ms",
+          "runtimePercentile": "26.68%",
+          "memory": "43.9 MB",
+          "memoryPercentile": "7.03%",
+          "timestamp": 1797956323
         }
       ]
     },
@@ -10976,6 +11053,54 @@
           "timestamp": 1797577449
         }
       ]
+    },
+    "0165": {
+      "frontendId": "165",
+      "title": "Compare Version Numbers",
+      "titleSlug": "compare-version-numbers",
+      "difficulty": "Medium",
+      "directory": "0165-compare-version-numbers",
+      "submissions": [
+        {
+          "submissionId": "2222806192",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "73.17%",
+          "memory": "42.7 MB",
+          "memoryPercentile": "9.86%",
+          "timestamp": 1797961799
+        }
+      ]
+    },
+    "0319": {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "titleSlug": "bulb-switcher",
+      "difficulty": "Medium",
+      "directory": "0319-bulb-switcher",
+      "submissions": [
+        {
+          "submissionId": "2224137299",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "41.8 MB",
+          "memoryPercentile": "7.11%",
+          "timestamp": 1798132186
+        },
+        {
+          "submissionId": "2224138240",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "0 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "41.3 MB",
+          "memoryPercentile": "80.70%",
+          "timestamp": 1798132267
+        }
+      ]
     }
   },
   "syncedSubmissionIds": [
@@ -11702,6 +11827,14 @@
     "2220351666",
     "2220355696",
     "2220356817",
-    "2220357465"
+    "2220357465",
+    "2221371090",
+    "2221981603",
+    "2222732938",
+    "2222806192",
+    "2223210173",
+    "2223223156",
+    "2224137299",
+    "2224138240"
   ]
 }

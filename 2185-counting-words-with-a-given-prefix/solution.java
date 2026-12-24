@@ -3,8 +3,8 @@
  * Difficulty: Easy
  * Language: Java
  * Runtime: 0 ms (Beats 100.00%)
- * Memory: 43.5 MB (Beats 83.50%)
- * Solved At: 2026-12-19 14:39:01 IST
+ * Memory: 43.6 MB (Beats 72.37%)
+ * Solved At: 2026-12-21 21:34:02 IST
  * Link: https://leetcode.com/problems/counting-words-with-a-given-prefix/
  */
 

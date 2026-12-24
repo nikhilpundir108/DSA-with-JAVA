@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **415** | **259** | **143** | **11** | **2026-12-19 15:02:01 IST** |
+| **420** | **261** | **145** | **12** | **2026-12-24 23:04:25 IST** |
 
 ---
 
@@ -107,6 +107,7 @@
 | 0155 | [Min Stack](https://leetcode.com/problems/min-stack/) | [Java](./0155-min-stack/solution.java) | `🟡 Medium` | 36 ms | 99.3 MB | 2026-11-25 |
 | 0160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | [Java](./0160-intersection-of-two-linked-lists/solution.java) | `🟢 Easy` | 2 ms | 53 MB | 2026-07-24 |
 | 0162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | [Java](./0162-find-peak-element/solution.java) | `🟡 Medium` | 0 ms | 44.3 MB | 2026-09-23 |
+| 0165 | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | [Java](./0165-compare-version-numbers/solution.java) | `🟡 Medium` | 1 ms | 42.7 MB | 2026-12-22 |
 | 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | [Java](./0167-two-sum-ii-input-array-is-sorted/solution.java) | `🟡 Medium` | 2 ms | 47.9 MB | 2026-07-21 |
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | [Java](./0168-excel-sheet-column-title/solution.java) | `🟢 Easy` | 0 ms | 42.1 MB | 2026-10-27 |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | [Java](./0169-majority-element/solution.java) | `🟢 Easy` | 24 ms | 54.5 MB | 2026-12-06 |
@@ -150,6 +151,7 @@
 | 0297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Java](./0297-serialize-and-deserialize-binary-tree/solution.java) | `🔴 Hard` | 7 ms | 47.7 MB | 2026-12-17 |
 | 0301 | [Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | [Java](./0301-remove-invalid-parentheses/solution.java) | `🔴 Hard` | 688 ms | 53.3 MB | 2026-10-07 |
 | 0303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | [Java](./0303-range-sum-query-immutable/solution.java) | `🟢 Easy` | 7 ms | 47.7 MB | 2026-09-18 |
+| 0319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Java](./0319-bulb-switcher/solution.java) | `🟡 Medium` | 0 ms | 41.3 MB | 2026-12-24 |
 | 0324 | [Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/) | [Java](./0324-wiggle-sort-ii/solution.java) | `🟡 Medium` | 8 ms | 48.9 MB | 2026-10-12 |
 | 0326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | [Java](./0326-power-of-three/solution.java) | `🟢 Easy` | 8 ms | 45.9 MB | 2026-10-07 |
 | 0328 | [Odd Even Linked List](https://leetcode.com/problems/odd-even-linked-list/) | [Java](./0328-odd-even-linked-list/solution.java) | `🟡 Medium` | 0 ms | 46.3 MB | 2026-07-29 |
@@ -323,6 +325,7 @@
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | [Java](./1979-find-greatest-common-divisor-of-array/solution.java) | `🟢 Easy` | 0 ms | 44.8 MB | 2026-09-03 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | [Java](./1984-minimum-difference-between-highest-and-lowest-of-k-scores/solution.java) | `🟢 Easy` | 8 ms | 47.1 MB | 2026-09-17 |
 | 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | [Java](./2000-reverse-prefix-of-word/solution.java) | `🟢 Easy` | 1 ms | 43.1 MB | 2026-09-10 |
+| 2062 | [Count Vowel Substrings of a String](https://leetcode.com/problems/count-vowel-substrings-of-a-string/) | [Java](./2062-count-vowel-substrings-of-a-string/solution.java) | `🟢 Easy` | 19 ms | 46.3 MB | 2026-12-23 |
 | 2078 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | [Java](./2078-two-furthest-houses-with-different-colors/solution.java) | `🟢 Easy` | 0 ms | 43.5 MB | 2026-09-08 |
 | 2085 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | [Java](./2085-count-common-words-with-one-occurrence/solution.java) | `🟢 Easy` | 7 ms | 46.3 MB | 2026-09-13 |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | [Java](./2089-find-target-indices-after-sorting-array/solution.java) | `🟢 Easy` | 1 ms | 44 MB | 2026-10-19 |
@@ -334,13 +337,14 @@
 | 2160 | [Minimum Sum of Four Digit Number After Splitting Digits](https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/) | [Java](./2160-minimum-sum-of-four-digit-number-after-splitting-digits/solution.java) | `🟢 Easy` | 1 ms | 42.5 MB | 2026-09-09 |
 | 2180 | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | [Java](./2180-count-integers-with-even-digit-sum/solution.java) | `🟢 Easy` | 1 ms | 42.2 MB | 2026-09-08 |
 | 2181 | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | [Java](./2181-merge-nodes-in-between-zeros/solution.java) | `🟡 Medium` | 4 ms | 224.6 MB | 2026-10-23 |
-| 2185 | [Counting Words With a Given Prefix](https://leetcode.com/problems/counting-words-with-a-given-prefix/) | [Java](./2185-counting-words-with-a-given-prefix/solution.java) | `🟢 Easy` | 0 ms | 43.5 MB | 2026-12-19 |
+| 2185 | [Counting Words With a Given Prefix](https://leetcode.com/problems/counting-words-with-a-given-prefix/) | [Java](./2185-counting-words-with-a-given-prefix/solution.java) | `🟢 Easy` | 0 ms | 43.6 MB | 2026-12-21 |
 | 2190 | [Most Frequent Number Following Key In an Array](https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/) | [Java](./2190-most-frequent-number-following-key-in-an-array/solution.java) | `🟢 Easy` | 3 ms | 46.3 MB | 2026-09-13 |
 | 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | [Java](./2215-find-the-difference-of-two-arrays/solution.java) | `🟢 Easy` | 9 ms | 47.1 MB | 2026-09-13 |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | [Java](./2235-add-two-integers/solution.java) | `🟢 Easy` | 0 ms | 42.1 MB | 2026-09-07 |
 | 2236 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | [Java](./2236-root-equals-sum-of-children/solution.java) | `🟢 Easy` | 0 ms | 43 MB | 2026-09-25 |
 | 2255 | [Count Prefixes of a Given String](https://leetcode.com/problems/count-prefixes-of-a-given-string/) | [Java](./2255-count-prefixes-of-a-given-string/solution.java) | `🟢 Easy` | 1 ms | 44 MB | 2026-12-19 |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Java](./2256-minimum-average-difference/solution.java) | `🟡 Medium` | 4 ms | 92.3 MB | 2026-12-09 |
+| 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | [Java](./2262-total-appeal-of-a-string/solution.java) | `🔴 Hard` | 6 ms | 46.4 MB | 2026-12-23 |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | [Java](./2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) | `🔴 Hard` | 65 ms | 48.8 MB | 2026-09-29 |
 | 2269 | [Find the K-Beauty of a Number](https://leetcode.com/problems/find-the-k-beauty-of-a-number/) | [Java](./2269-find-the-k-beauty-of-a-number/solution.java) | `🟢 Easy` | 1 ms | 42.2 MB | 2026-09-17 |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [Java](./2295-replace-elements-in-an-array/solution.java) | `🟡 Medium` | 39 ms | 142.4 MB | 2026-12-11 |
@@ -402,6 +406,7 @@
 | 3461 | [Check If Digits Are Equal in String After Operations I](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-i/) | [Java](./3461-check-if-digits-are-equal-in-string-after-operations-i/solution.java) | `🟢 Easy` | 9 ms | 46 MB | 2026-11-14 |
 | 3483 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | [Java](./3483-unique-3-digit-even-numbers/solution.java) | `🟢 Easy` | 5 ms | 46.5 MB | 2026-09-13 |
 | 3498 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | [Java](./3498-reverse-degree-of-a-string/solution.java) | `🟢 Easy` | 1 ms | 43.9 MB | 2026-09-20 |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Java](./3545-minimum-deletions-for-at-most-k-distinct-characters/solution.java) | `🟢 Easy` | 5 ms | 43.9 MB | 2026-12-22 |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | [Java](./3550-smallest-index-with-digit-sum-equal-to-index/solution.java) | `🟢 Easy` | 1 ms | 45.8 MB | 2026-09-25 |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Java](./3561-resulting-string-after-adjacent-removals/solution.java) | `🟡 Medium` | 93 ms | 47.5 MB | 2026-12-05 |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | [Java](./3723-maximize-sum-of-squares-of-digits/solution.java) | `🟡 Medium` | 124 ms | 47.7 MB | 2026-10-14 |

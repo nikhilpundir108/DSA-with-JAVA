@@ -46,6 +46,6 @@ Explanation: There are no strings that contain "code" as a prefix.
 
 - **Language:** Java
 - **Runtime:** 0 ms (Beats 100.00%)
-- **Memory:** 43.5 MB (Beats 83.50%)
-- **Submission Date:** 2026-12-19 14:39:01 IST
+- **Memory:** 43.6 MB (Beats 72.37%)
+- **Submission Date:** 2026-12-21 21:34:02 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/counting-words-with-a-given-prefix/)
