@@ -47,8 +47,8 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
 
 ## 📈 Submission Details
 
-- **Language:** Java
-- **Runtime:** 65 ms (Beats 40.59%)
-- **Memory:** 47.7 MB (Beats 64.70%)
-- **Submission Date:** 2026-08-24 16:11:39
+- **Language:** TypeScript
+- **Runtime:** 78 ms (Beats 58.09%)
+- **Memory:** 69.6 MB (Beats 48.98%)
+- **Submission Date:** 2026-12-25 20:32:16 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
