@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **420** | **261** | **145** | **12** | **2026-12-24 23:04:25 IST** |
+| **420** | **261** | **145** | **12** | **2026-12-25 18:20:23 IST** |
 
 ---
 
@@ -19,8 +19,8 @@
 
 | # | Title | Solution | Difficulty | Runtime | Memory | Solved Date |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|
-| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Java](./0001-two-sum/solution.java) | `🟢 Easy` | 2 ms | 46.9 MB | 2026-12-05 |
-| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Java](./0002-add-two-numbers/solution.java) | `🟡 Medium` | 2 ms | 46 MB | 2026-10-18 |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Java](./0001-two-sum/solution.java), [TypeScript](./0001-two-sum/solution.ts) | `🟢 Easy` | 1 ms | 59.5 MB | 2026-12-25 |
+| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | [Java](./0002-add-two-numbers/solution.java), [TypeScript](./0002-add-two-numbers/solution.ts) | `🟡 Medium` | 5 ms | 68.1 MB | 2026-12-25 |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Java](./0003-longest-substring-without-repeating-characters/solution.java) | `🟡 Medium` | 65 ms | 47.7 MB | 2026-08-24 |
 | 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Java](./0004-median-of-two-sorted-arrays/solution.java) | `🔴 Hard` | 7 ms | 48.7 MB | 2025-11-03 |
 | 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Java](./0005-longest-palindromic-substring/solution.java) | `🟡 Medium` | 149 ms | 43.2 MB | 2026-11-04 |

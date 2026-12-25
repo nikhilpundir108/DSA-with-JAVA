@@ -48,8 +48,8 @@ Output: [8,9,9,9,0,0,0,1]
 
 ## 📈 Submission Details
 
-- **Language:** Java
-- **Runtime:** 2 ms (Beats 8.50%)
-- **Memory:** 46 MB (Beats 95.18%)
-- **Submission Date:** 2026-10-18 15:26:06 IST
+- **Language:** TypeScript
+- **Runtime:** 5 ms (Beats 40.44%)
+- **Memory:** 68.1 MB (Beats 17.90%)
+- **Submission Date:** 2026-12-25 16:04:32 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/add-two-numbers/)

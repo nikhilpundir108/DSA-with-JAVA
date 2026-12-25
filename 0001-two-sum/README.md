@@ -54,8 +54,8 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 
 ## 📈 Submission Details
 
-- **Language:** Java
-- **Runtime:** 2 ms (Beats 99.41%)
-- **Memory:** 46.9 MB (Beats 27.30%)
-- **Submission Date:** 2026-12-05 15:22:54 IST
+- **Language:** TypeScript
+- **Runtime:** 1 ms (Beats 92.14%)
+- **Memory:** 59.5 MB (Beats 58.94%)
+- **Submission Date:** 2026-12-25 15:26:50 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/two-sum/)
