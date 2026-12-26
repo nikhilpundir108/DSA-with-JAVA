@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **420** | **261** | **145** | **12** | **2026-12-26 03:48:17 IST** |
+| **421** | **262** | **145** | **12** | **2026-12-26 17:38:04 IST** |
 
 ---
 
@@ -415,6 +415,7 @@
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Java](./3732-maximum-product-of-three-elements-after-one-replacement/solution.java) | `🟡 Medium` | 5 ms | 96.3 MB | 2026-12-12 |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | [Java](./3736-minimum-moves-to-equal-array-elements-iii/solution.java) | `🟢 Easy` | 2 ms | 45.7 MB | 2026-11-03 |
 | 3783 | [Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | [Java](./3783-mirror-distance-of-an-integer/solution.java) | `🟢 Easy` | 1 ms | 42.6 MB | 2026-09-08 |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [Java](./3842-toggle-light-bulbs/solution.java), [TypeScript](./3842-toggle-light-bulbs/solution.ts) | `🟢 Easy` | 2 ms | 66.1 MB | 2026-12-26 |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | [Java](./3870-count-commas-in-range/solution.java) | `🟢 Easy` | 1 ms | 42.7 MB | 2026-09-08 |
 | 3871 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | [Java](./3871-count-commas-in-range-ii/solution.java) | `🟡 Medium` | 1 ms | 42 MB | 2026-09-09 |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Java](./3884-first-matching-character-from-both-ends/solution.java) | `🟢 Easy` | 1 ms | 42.7 MB | 2026-12-04 |
