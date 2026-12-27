@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-26T12:08:04.761Z",
-  "totalSolved": 421,
+  "lastSyncedAt": "2026-12-27T12:22:06.201Z",
+  "totalSolved": 422,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -4344,6 +4344,45 @@
           "memory": "42.7 MB",
           "memoryPercentile": "85.84%",
           "timestamp": 1796389727
+        }
+      ]
+    },
+    "3894": {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "titleSlug": "traffic-signal-color",
+      "difficulty": "Easy",
+      "directory": "3894-traffic-signal-color",
+      "submissions": [
+        {
+          "submissionId": "2225702303",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.8 MB",
+          "memoryPercentile": "80.52%",
+          "timestamp": 1798351767
+        },
+        {
+          "submissionId": "2225703332",
+          "language": "typescript",
+          "file": "solution.ts",
+          "runtime": "3 ms",
+          "runtimePercentile": "5.00%",
+          "memory": "64.2 MB",
+          "memoryPercentile": "5.00%",
+          "timestamp": 1798351862
+        },
+        {
+          "submissionId": "2225703563",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "1 ms",
+          "runtimePercentile": "100.00%",
+          "memory": "42.8 MB",
+          "memoryPercentile": "67.04%",
+          "timestamp": 1798351885
         }
       ]
     },
@@ -11932,6 +11971,9 @@
     "2224964944",
     "2224969446",
     "2224969579",
-    "2224979108"
+    "2224979108",
+    "2225702303",
+    "2225703332",
+    "2225703563"
   ]
 }
