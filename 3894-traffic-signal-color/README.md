@@ -45,6 +45,6 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 
 - **Language:** Java
 - **Runtime:** 1 ms (Beats 100.00%)
-- **Memory:** 42.6 MB (Beats 91.67%)
-- **Submission Date:** 2026-12-28 23:29:11 IST
+- **Memory:** 43 MB (Beats 50.71%)
+- **Submission Date:** 2026-12-29 23:04:21 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/traffic-signal-color/)
