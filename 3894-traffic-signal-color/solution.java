@@ -3,8 +3,8 @@
  * Difficulty: Easy
  * Language: Java
  * Runtime: 1 ms (Beats 100.00%)
- * Memory: 42.8 MB (Beats 67.04%)
- * Solved At: 2026-12-27 11:41:25 IST
+ * Memory: 42.6 MB (Beats 91.67%)
+ * Solved At: 2026-12-28 23:29:11 IST
  * Link: https://leetcode.com/problems/traffic-signal-color/
  */
 
