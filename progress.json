@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-29T22:56:43.807Z",
-  "totalSolved": 422,
+  "lastSyncedAt": "2026-12-30T23:06:06.118Z",
+  "totalSolved": 423,
   "solvedProblems": {
     "1002": {
       "frontendId": "1002",
@@ -1898,6 +1898,25 @@
           "memory": "43.1 MB",
           "memoryPercentile": "37.02%",
           "timestamp": 1789017961
+        }
+      ]
+    },
+    "2053": {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "titleSlug": "kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "directory": "2053-kth-distinct-string-in-an-array",
+      "submissions": [
+        {
+          "submissionId": "2228233870",
+          "language": "java",
+          "file": "solution.java",
+          "runtime": "7 ms",
+          "runtimePercentile": "77.10%",
+          "memory": "46 MB",
+          "memoryPercentile": "5.65%",
+          "timestamp": 1798641881
         }
       ]
     },
@@ -11996,6 +12015,7 @@
     "2225703332",
     "2225703563",
     "2226872723",
-    "2227614916"
+    "2227614916",
+    "2228233870"
   ]
 }
