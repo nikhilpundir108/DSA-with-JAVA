@@ -2,9 +2,9 @@
  * Problem: Kth Distinct String in an Array (LeetCode #2053)
  * Difficulty: Easy
  * Language: Java
- * Runtime: 7 ms (Beats 77.10%)
- * Memory: 46 MB (Beats 5.65%)
- * Solved At: 2026-12-30 20:14:41 IST
+ * Runtime: 6 ms (Beats 97.04%)
+ * Memory: 46.2 MB (Beats 8.98%)
+ * Solved At: 2026-12-31 20:18:30 IST
  * Link: https://leetcode.com/problems/kth-distinct-string-in-an-array/
  */
 

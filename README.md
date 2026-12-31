@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **423** | **264** | **145** | **12** | **2026-12-31 04:36:06 IST** |
+| **423** | **264** | **145** | **12** | **2027-01-01 04:27:36 IST** |
 
 ---
 
@@ -325,7 +325,7 @@
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | [Java](./1979-find-greatest-common-divisor-of-array/solution.java) | `🟢 Easy` | 0 ms | 44.8 MB | 2026-09-03 |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | [Java](./1984-minimum-difference-between-highest-and-lowest-of-k-scores/solution.java) | `🟢 Easy` | 8 ms | 47.1 MB | 2026-09-17 |
 | 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | [Java](./2000-reverse-prefix-of-word/solution.java) | `🟢 Easy` | 1 ms | 43.1 MB | 2026-09-10 |
-| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Java](./2053-kth-distinct-string-in-an-array/solution.java) | `🟢 Easy` | 7 ms | 46 MB | 2026-12-30 |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | [Java](./2053-kth-distinct-string-in-an-array/solution.java) | `🟢 Easy` | 6 ms | 46.2 MB | 2026-12-31 |
 | 2062 | [Count Vowel Substrings of a String](https://leetcode.com/problems/count-vowel-substrings-of-a-string/) | [Java](./2062-count-vowel-substrings-of-a-string/solution.java) | `🟢 Easy` | 19 ms | 46.3 MB | 2026-12-23 |
 | 2078 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors/) | [Java](./2078-two-furthest-houses-with-different-colors/solution.java) | `🟢 Easy` | 0 ms | 43.5 MB | 2026-09-08 |
 | 2085 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence/) | [Java](./2085-count-common-words-with-one-occurrence/solution.java) | `🟢 Easy` | 7 ms | 46.3 MB | 2026-09-13 |

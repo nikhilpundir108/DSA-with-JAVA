@@ -59,7 +59,7 @@ The only distinct string is "b". Since there are fewer than 3 distinct strings, 
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 7 ms (Beats 77.10%)
-- **Memory:** 46 MB (Beats 5.65%)
-- **Submission Date:** 2026-12-30 20:14:41 IST
+- **Runtime:** 6 ms (Beats 97.04%)
+- **Memory:** 46.2 MB (Beats 8.98%)
+- **Submission Date:** 2026-12-31 20:18:30 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
