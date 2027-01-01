@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **423** | **264** | **145** | **12** | **2027-01-01 04:27:36 IST** |
+| **423** | **264** | **145** | **12** | **2027-01-01 19:41:54 IST** |
 
 ---
 
@@ -144,7 +144,7 @@
 | 0260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | [Java](./0260-single-number-iii/solution.java) | `🟡 Medium` | 5 ms | 47.8 MB | 2026-10-28 |
 | 0263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | [Java](./0263-ugly-number/solution.java) | `🟢 Easy` | 1 ms | 42.1 MB | 2026-11-13 |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | [Java](./0268-missing-number/solution.java) | `🟢 Easy` | 0 ms | 46.9 MB | 2026-10-20 |
-| 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [Java](./0278-first-bad-version/solution.java) | `🟢 Easy` | 13 ms | 42.1 MB | 2026-09-25 |
+| 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [Java](./0278-first-bad-version/solution.java), [TypeScript](./0278-first-bad-version/solution.ts) | `🟢 Easy` | 14 ms | 42 MB | 2027-01-01 |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [Java](./0283-move-zeroes/solution.java) | `🟢 Easy` | 2 ms | 48 MB | 2026-09-02 |
 | 0290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | [Java](./0290-word-pattern/solution.java) | `🟢 Easy` | 1 ms | 42.3 MB | 2026-11-11 |
 | 0292 | [Nim Game](https://leetcode.com/problems/nim-game/) | [Java](./0292-nim-game/solution.java) | `🟢 Easy` | 0 ms | 42.2 MB | 2026-09-25 |

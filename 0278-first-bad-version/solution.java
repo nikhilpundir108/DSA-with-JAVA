@@ -2,9 +2,9 @@
  * Problem: First Bad Version (LeetCode #278)
  * Difficulty: Easy
  * Language: Java
- * Runtime: 13 ms (Beats 99.81%)
- * Memory: 42.1 MB (Beats 54.51%)
- * Solved At: 2026-09-25 24:43:21 IST
+ * Runtime: 14 ms (Beats 64.71%)
+ * Memory: 42 MB (Beats 6.78%)
+ * Solved At: 2027-01-01 18:07:35 IST
  * Link: https://leetcode.com/problems/first-bad-version/
  */
 

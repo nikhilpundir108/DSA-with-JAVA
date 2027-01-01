@@ -44,7 +44,7 @@ Output: 1
 ## 📈 Submission Details
 
 - **Language:** Java
-- **Runtime:** 13 ms (Beats 99.81%)
-- **Memory:** 42.1 MB (Beats 54.51%)
-- **Submission Date:** 2026-09-25 24:43:21 IST
+- **Runtime:** 14 ms (Beats 64.71%)
+- **Memory:** 42 MB (Beats 6.78%)
+- **Submission Date:** 2027-01-01 18:07:35 IST
 - **LeetCode Link:** [View Problem](https://leetcode.com/problems/first-bad-version/)
