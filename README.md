@@ -11,7 +11,7 @@
 
 | 🎯 Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🕒 Last Synced |
 |:---:|:---:|:---:|:---:|:---:|
-| **423** | **264** | **145** | **12** | **2027-01-01 19:41:54 IST** |
+| **424** | **265** | **145** | **12** | **2027-01-02 18:18:26 IST** |
 
 ---
 
@@ -311,6 +311,7 @@
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | [Java](./1768-merge-strings-alternately/solution.java) | `🟢 Easy` | 1 ms | 42.7 MB | 2026-11-25 |
 | 1773 | [Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/) | [Java](./1773-count-items-matching-a-rule/solution.java) | `🟢 Easy` | 4 ms | 49.9 MB | 2026-09-10 |
 | 1781 | [Sum of Beauty of All Substrings](https://leetcode.com/problems/sum-of-beauty-of-all-substrings/) | [Java](./1781-sum-of-beauty-of-all-substrings/solution.java) | `🟡 Medium` | 70 ms | 44.7 MB | 2026-10-06 |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | [Java](./1796-second-largest-digit-in-a-string/solution.java) | `🟢 Easy` | 2 ms | 43.3 MB | 2027-01-02 |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | [Java](./1807-evaluate-the-bracket-pairs-of-a-string/solution.java) | `🟡 Medium` | 34 ms | 94 MB | 2026-09-26 |
 | 1812 | [Determine Color of a Chessboard Square](https://leetcode.com/problems/determine-color-of-a-chessboard-square/) | [Java](./1812-determine-color-of-a-chessboard-square/solution.java) | `🟢 Easy` | 0 ms | 42.8 MB | 2026-09-07 |
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | [Java](./1822-sign-of-the-product-of-an-array/solution.java) | `🟢 Easy` | 0 ms | 44.9 MB | 2026-09-17 |
